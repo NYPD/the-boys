@@ -59,7 +59,11 @@ export default function PartyRoster({ onOpenLightbox }) {
         <p className="squad-banner-text">
           Rolling as <strong>two healers and two tanks</strong> makes us the best f&rsquo;ing group
           in the game — an instant dungeon core, ridiculously valuable for any guild to have, and{' '}
-          <em>very</em> desirable.
+          <em>very</em> desirable. We might troll Discord, get lost, and skin mobs mid-pull,{' '}
+          <strong>
+            but when it&rsquo;s boss time or someone butt pulls the entire room, we lock in, nut
+            up, and the boys always deliver.
+          </strong>
         </p>
       </div>
 
