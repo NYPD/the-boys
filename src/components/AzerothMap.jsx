@@ -26,7 +26,7 @@ const ZONE_LABELS = [
   { name: 'Azshara', x: 388, y: 256, continent: 'kal' },
   { name: 'Ashenvale', x: 266, y: 318, continent: 'kal' },
   { name: 'The Barrens', x: 306, y: 394, continent: 'kal', muted: true },
-  { name: 'Dustwallow', x: 326, y: 458, continent: 'kal' },
+  { name: 'Dustwallow', x: 326, y: 458, continent: 'kal', muted: true },
   { name: 'Theramore', x: 406, y: 486, continent: 'kal' },
   { name: 'Feralas', x: 212, y: 534, continent: 'kal' },
   { name: "Un'Goro", x: 256, y: 568, continent: 'kal' },
@@ -42,6 +42,7 @@ const ZONE_LABELS = [
   { name: 'Stormwind', x: 786, y: 526, continent: 'ek' },
   { name: 'Riverlands', x: 1004, y: 536, continent: 'ek', highlight: true },
   { name: 'Duskwood', x: 866, y: 602, continent: 'ek' },
+  { name: 'Swamp of Sorrows', x: 960, y: 624, continent: 'ek' },
   { name: 'Stranglethorn Vale', x: 858, y: 696, continent: 'ek' },
 ];
 
